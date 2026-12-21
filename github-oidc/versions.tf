@@ -4,7 +4,7 @@ terraform {
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
-      version = "~> 4.0" # uses user_assigned_identity_id on federated credentials (recent 4.x)
+      version = "~> 5.16" # uses user_assigned_identity_id on federated credentials (recent 4.x)
     }
     azuread = {
       source  = "hashicorp/azuread"

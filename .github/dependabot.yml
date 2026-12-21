@@ -3,14 +3,17 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+    open-pull-requests-limit: 2
   - package-ecosystem: pip
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+    open-pull-requests-limit: 2
   - package-ecosystem: terraform
     directories:
       - "/github-oidc"
       - "/workload-identities"
     schedule:
-      interval: weekly
+      interval: monthly
+    open-pull-requests-limit: 2

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1", "appId": "aaaa-legacy", "displayName": "legacy-batch-job",
+    "owners": [],
+    "passwordCredentials": [
+      {"keyId": "k1", "displayName": "created-2024", "startDateTime": "2026-01-01T00:00:00Z", "endDateTime": "2028-01-01T00:00:00Z"}
+    ],
+    "keyCredentials": [], "federatedIdentityCredentials": []
+  },
+  {
+    "id": "2", "appId": "bbbb-migrating", "displayName": "reporting-service",
+    "owners": [{"id": "u1"}],
+    "passwordCredentials": [
+      {"keyId": "k2", "displayName": "old", "startDateTime": "2026-10-01T00:00:00Z", "endDateTime": "2026-12-10T00:00:00Z"}
+    ],
+    "keyCredentials": [],
+    "federatedIdentityCredentials": [{"name": "github-main", "issuer": "https://token.actions.githubusercontent.com", "subject": "repo:x/y:ref:refs/heads/main"}]
+  },
+  {
+    "id": "3", "appId": "cccc-clean", "displayName": "ci-deployer",
+    "owners": [{"id": "u2"}],
+    "passwordCredentials": [], "keyCredentials": [],
+    "federatedIdentityCredentials": [{"name": "github-prod"}]
+  },
+  {
+    "id": "4", "appId": "dddd-leftover", "displayName": "old-prototype",
+    "owners": [{"id": "u3"}],
+    "passwordCredentials": [
+      {"keyId": "k4", "displayName": "expired", "startDateTime": "2025-01-01T00:00:00Z", "endDateTime": "2025-06-01T00:00:00Z"}
+    ],
+    "keyCredentials": [], "federatedIdentityCredentials": []
+  }
+]

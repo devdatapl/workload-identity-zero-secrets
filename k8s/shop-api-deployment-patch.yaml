@@ -26,7 +26,7 @@ spec:
       serviceAccountName: shop-api
       containers:
         - name: shop-api
-          image: ghcr.io/golvoaz/cloud-native-service-cicd:main
+          image: ghcr.io/devdatapl/cloud-native-service-cicd:main
           volumeMounts:
             - name: secrets
               mountPath: /mnt/secrets

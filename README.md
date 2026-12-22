@@ -12,6 +12,10 @@ visible:
    workflow) that finds long-lived secrets, secrets without an owner, expiring credentials and
    secrets that are no longer needed because federation already exists.
 
+![Output of the checks in workload-identity-zero-secrets](docs/images/demo.png)
+
+*Terraform, manifests and the inventory tool are checked on every push. From the CI log, shortened.*
+
 ## Why
 
 Non-human identities (service principals, CI credentials, API keys) usually outnumber human
